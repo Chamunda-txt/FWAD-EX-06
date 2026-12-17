@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Standard Calculator | FWAD Ex 06</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="calculator-wrapper">
+    <header class="calc-header">
+      <h1>Standard Calculator</h1>
+      <p>HTML, CSS &amp; JavaScript</p>
+    </header>
+
+    <section class="calculator" aria-label="Calculator">
+      <div class="display-screen">
+        <div id="history" class="display-history" aria-live="polite"></div>
+        <div id="display" class="display-current" aria-live="polite">0</div>
+      </div>
+
+      <div class="buttons-grid">
+        <button type="button" class="btn btn-action span-two" data-action="clear">C</button>
+        <button type="button" class="btn btn-action" data-action="delete">DEL</button>
+        <button type="button" class="btn btn-operator" data-value="/">÷</button>
+
+        <button type="button" class="btn" data-value="7">7</button>
+        <button type="button" class="btn" data-value="8">8</button>
+        <button type="button" class="btn" data-value="9">9</button>
+        <button type="button" class="btn btn-operator" data-value="*">×</button>
+
+        <button type="button" class="btn" data-value="4">4</button>
+        <button type="button" class="btn" data-value="5">5</button>
+        <button type="button" class="btn" data-value="6">6</button>
+        <button type="button" class="btn btn-operator" data-value="-">−</button>
+
+        <button type="button" class="btn" data-value="1">1</button>
+        <button type="button" class="btn" data-value="2">2</button>
+        <button type="button" class="btn" data-value="3">3</button>
+        <button type="button" class="btn btn-operator" data-value="+">+</button>
+
+        <button type="button" class="btn span-two" data-value="0">0</button>
+        <button type="button" class="btn" data-value=".">.</button>
+        <button type="button" class="btn btn-equals" data-action="equals">=</button>
+      </div>
+    </section>
+
+    <footer class="calc-footer">
+      <p>Designed by <span>Chamunda S</span> | Keyboard Supported</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

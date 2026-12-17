@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.calculator-wrapper {
+  width: 100%;
+  max-width: 360px;
+}
+
+.calc-header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.calc-header h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.calc-header p {
+  font-size: 0.88rem;
+  color: #94a3b8;
+}
+
+.calculator {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+}
+
+.display-screen {
+  background-color: #0f172a;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 18px;
+  text-align: right;
+  min-height: 88px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  word-wrap: break-word;
+  word-break: break-all;
+}
+
+.display-history {
+  font-size: 0.9rem;
+  color: #94a3b8;
+  min-height: 20px;
+}
+
+.display-current {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.buttons-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  border: none;
+  border-radius: 12px;
+  padding: 16px 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  background-color: #334155;
+  color: #f8fafc;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+  background-color: #475569;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.btn-operator {
+  background-color: #f59e0b;
+  color: #0f172a;
+}
+
+.btn-operator:hover {
+  background-color: #fbbf24;
+}
+
+.btn-action {
+  background-color: #475569;
+  color: #f8fafc;
+}
+
+.btn-action:hover {
+  background-color: #64748b;
+}
+
+.btn-equals {
+  background-color: #10b981;
+  color: #0f172a;
+}
+
+.btn-equals:hover {
+  background-color: #34d399;
+}
+
+.span-two {
+  grid-column: span 2;
+}
+
+.calc-footer {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.calc-footer span {
+  color: #f59e0b;
+  font-weight: 600;
+}
